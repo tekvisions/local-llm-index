@@ -752,6 +752,29 @@
         }
       ],
       "evidence_sha256": "124029d81030ea961a157ba464819155f8e50e36915b34ba2acc4bb54701fceb"
+    },
+    {
+      "slug": "waybarrios-vllm-mlx",
+      "entity": "waybarrios/vllm-mlx",
+      "canonical_url": "https://localllm.kymatalabs.com/p/waybarrios-vllm-mlx/",
+      "repository": "https://github.com/waybarrios/vllm-mlx",
+      "summary": "Publisher description of waybarrios/vllm-mlx: High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batching, multimodal models, MCP tool calling, and Claude Code support. The saved 2026-11-27 catalog classified it under Inference Engines.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Inference Engines work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-27T18:30:37.718096+00:00",
+      "reviewed_on": "2026-11-28",
+      "last_successful_source_commit": "914088579f478f9ab2966475bb21694d6975961c",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-28 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/waybarrios/vllm-mlx/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "7ef876daeb2eb935dac298fd3492e2ecdc08faa2cb84f2c1c6b11f796c49265e",
+          "blob_sha": "a1af97ea8088b5d278ac3d223d276595baa340d8"
+        }
+      ],
+      "evidence_sha256": "7ef876daeb2eb935dac298fd3492e2ecdc08faa2cb84f2c1c6b11f796c49265e"
     }
   ],
   "retirements": [],
