@@ -775,6 +775,52 @@
         }
       ],
       "evidence_sha256": "7ef876daeb2eb935dac298fd3492e2ecdc08faa2cb84f2c1c6b11f796c49265e"
+    },
+    {
+      "slug": "haujetzhao-qwen3-asr-gguf",
+      "entity": "HaujetZhao/Qwen3-ASR-GGUF",
+      "canonical_url": "https://localllm.kymatalabs.com/p/haujetzhao-qwen3-asr-gguf/",
+      "repository": "https://github.com/HaujetZhao/Qwen3-ASR-GGUF",
+      "summary": "The saved 2026-11-28 catalog classified HaujetZhao/Qwen3-ASR-GGUF under Quantization & Formats; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:13:45.116437+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "aadec5bb245434a1b33b453c82db17bc97769f46",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/HaujetZhao/Qwen3-ASR-GGUF/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "6fa01aef3e58ac86153ab20c122dcfa71c2d9dade3d4502ff7f8ed2765f8a779",
+          "blob_sha": "4d0b3aaac616fbb3b343bba4b942879ea508c482"
+        }
+      ],
+      "evidence_sha256": "6fa01aef3e58ac86153ab20c122dcfa71c2d9dade3d4502ff7f8ed2765f8a779"
+    },
+    {
+      "slug": "sharpai-swiftlm",
+      "entity": "SharpAI/SwiftLM",
+      "canonical_url": "https://localllm.kymatalabs.com/p/sharpai-swiftlm/",
+      "repository": "https://github.com/SharpAI/SwiftLM",
+      "summary": "Publisher description of SharpAI/SwiftLM: ⚡ Native MLX Swift LLM inference server for Apple Silicon. OpenAI-compatible API, SSD streaming for 100B+ MoE models, TurboQuant KV cache compression, MACOS + iOS iPhone app. The saved 2026-11-28 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-28T17:13:45.116437+00:00",
+      "reviewed_on": "2026-11-29",
+      "last_successful_source_commit": "aadec5bb245434a1b33b453c82db17bc97769f46",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-11-29 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/SharpAI/SwiftLM/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "bec347f2efc91a802c0ae7c913e23a73e290d8c8a78229f547a5c48fc0ca54fb",
+          "blob_sha": "b48be38c79610e0e49b9786acffdb373c4cd6832"
+        }
+      ],
+      "evidence_sha256": "bec347f2efc91a802c0ae7c913e23a73e290d8c8a78229f547a5c48fc0ca54fb"
     }
   ],
   "retirements": [],
