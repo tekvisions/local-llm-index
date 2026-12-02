@@ -821,6 +821,98 @@
         }
       ],
       "evidence_sha256": "bec347f2efc91a802c0ae7c913e23a73e290d8c8a78229f547a5c48fc0ca54fb"
+    },
+    {
+      "slug": "gianlucamazza-xllama",
+      "entity": "gianlucamazza/xllama",
+      "canonical_url": "https://localllm.kymatalabs.com/p/gianlucamazza-xllama/",
+      "repository": "https://github.com/gianlucamazza/xllama",
+      "summary": "Publisher description of gianlucamazza/xllama: Local LLM inference on Xbox Series S and Series X in Developer Mode: llama.cpp (GGUF) + ONNX Runtime GenAI, an OpenAI-compatible LAN endpoint (off by default), SD-Turbo image generation and experimental on-device fine-tuning. Measured on Series S. Independent project, not affiliated with Microsoft. The saved 2026-11-30 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:42:59.708526+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "7e8ad72e3e9674875e05d55eda4c864036e097f7",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/gianlucamazza/xllama/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e6ea16606fef53c94c80f6ad62d47a25bedf3608b41145b2fc50381180984eec",
+          "blob_sha": "3a9f021706d147c9410c3aca5bef922e1083c13e"
+        }
+      ],
+      "evidence_sha256": "e6ea16606fef53c94c80f6ad62d47a25bedf3608b41145b2fc50381180984eec"
+    },
+    {
+      "slug": "papersgpt-papersgpt-for-zotero",
+      "entity": "papersgpt/papersgpt-for-zotero",
+      "canonical_url": "https://localllm.kymatalabs.com/p/papersgpt-papersgpt-for-zotero/",
+      "repository": "https://github.com/papersgpt/papersgpt-for-zotero",
+      "summary": "Publisher description of papersgpt/papersgpt-for-zotero: Professional AI research tool for Zotero: chat with PDFs, whole-library search, Literature Radar, AutoPilot. 30+ LLMs or local models; built-in MCP server. Chat with your pocket Zotero on iPhone → https://www.docsagent.app. The saved 2026-11-30 catalog classified it under Inference Engines.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Inference Engines work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:42:59.708526+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "7e8ad72e3e9674875e05d55eda4c864036e097f7",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/papersgpt/papersgpt-for-zotero/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "83001287f54aa5486ce55b7b150acfd86c824f2ab9b0666b94de6d7663301b3d",
+          "blob_sha": "31dbfa26114c0626cb7bc709163695df0dbe9245"
+        }
+      ],
+      "evidence_sha256": "83001287f54aa5486ce55b7b150acfd86c824f2ab9b0666b94de6d7663301b3d"
+    },
+    {
+      "slug": "psmarter-mini-infer",
+      "entity": "psmarter/mini-infer",
+      "canonical_url": "https://localllm.kymatalabs.com/p/psmarter-mini-infer/",
+      "repository": "https://github.com/psmarter/mini-infer",
+      "summary": "Publisher description of psmarter/mini-infer: LLM inference engine from scratch, paged KV cache, continuous batching, chunked prefill, prefix caching, speculative decoding, CUDA graph, tensor parallelism, OpenAI-compatible serving. The saved 2026-11-30 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:42:59.708526+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "7e8ad72e3e9674875e05d55eda4c864036e097f7",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/psmarter/mini-infer/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4ba50e153af53e91614003cc4a7a4a7e5d9b07a712816c29dd2f5df4c00c1e75",
+          "blob_sha": "040925d6110742d2c86a081271661c4906a26041"
+        }
+      ],
+      "evidence_sha256": "4ba50e153af53e91614003cc4a7a4a7e5d9b07a712816c29dd2f5df4c00c1e75"
+    },
+    {
+      "slug": "ubergarm-r1-ktransformers-guide",
+      "entity": "ubergarm/r1-ktransformers-guide",
+      "canonical_url": "https://localllm.kymatalabs.com/p/ubergarm-r1-ktransformers-guide/",
+      "repository": "https://github.com/ubergarm/r1-ktransformers-guide",
+      "summary": "Publisher description of ubergarm/r1-ktransformers-guide: run DeepSeek-R1 GGUFs on KTransformers. The saved 2026-11-30 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T21:42:59.708526+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "7e8ad72e3e9674875e05d55eda4c864036e097f7",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ubergarm/r1-ktransformers-guide/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f7a2e0f37e69fbe9d76568054239684575da17b07f8d13ff0bb87ed87fba2792",
+          "blob_sha": "8e8f266aa5f31c04e36dbcae2bac52a7658a636a"
+        }
+      ],
+      "evidence_sha256": "f7a2e0f37e69fbe9d76568054239684575da17b07f8d13ff0bb87ed87fba2792"
     }
   ],
   "retirements": [],
