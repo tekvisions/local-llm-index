@@ -913,6 +913,29 @@
         }
       ],
       "evidence_sha256": "f7a2e0f37e69fbe9d76568054239684575da17b07f8d13ff0bb87ed87fba2792"
+    },
+    {
+      "slug": "apocas-restai",
+      "entity": "apocas/restai",
+      "canonical_url": "https://localllm.kymatalabs.com/p/apocas-restai/",
+      "repository": "https://github.com/apocas/restai",
+      "summary": "Publisher description of apocas/restai: RESTai is an AIaaS (AI as a Service) open-source platform. Supports many public and local LLM suported by Ollama/vLLM/etc. Precise embeddings usage, tuning, analytics etc. Built-in image/audio generation with dynamic loading generators. Live chat deployment. Built-in block based graphical language. Prompt versioning and much more... The saved 2026-12-02 catalog classified it under Inference Engines.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Inference Engines work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-02T06:12:48.944156+00:00",
+      "reviewed_on": "2026-12-03",
+      "last_successful_source_commit": "e365969629ae185b25de1c08cc54b322875b557b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-03 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/apocas/restai/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "ff674f4b1454dfc51f686867151d4b0cf4f495633cb7c01623f4f0b005e3d4a6",
+          "blob_sha": "223644909126ae363271a0fad5ad4580a411025e"
+        }
+      ],
+      "evidence_sha256": "ff674f4b1454dfc51f686867151d4b0cf4f495633cb7c01623f4f0b005e3d4a6"
     }
   ],
   "retirements": [],
