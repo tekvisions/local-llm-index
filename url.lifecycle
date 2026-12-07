@@ -936,6 +936,52 @@
         }
       ],
       "evidence_sha256": "ff674f4b1454dfc51f686867151d4b0cf4f495633cb7c01623f4f0b005e3d4a6"
+    },
+    {
+      "slug": "lichuang-semquery",
+      "entity": "lichuang/semquery",
+      "canonical_url": "https://localllm.kymatalabs.com/p/lichuang-semquery/",
+      "repository": "https://github.com/lichuang/semquery",
+      "summary": "Publisher description of lichuang/semquery: Local document Q&A in your terminal, powered by on-device LLMs. The saved 2026-12-06 catalog classified it under On-Device & Mobile.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for On-Device & Mobile work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-06T17:30:14.883826+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "8831468a442eaf52a78b99bb890eb86aa1b4e736",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-07 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/lichuang/semquery/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "d3289b47ee7583cb200648c3a9fdf2977a87fb0b54ccbc81a6093c1f7da1a34e",
+          "blob_sha": "a76a6746c63a6ddf3346e0ef616eb138673e3ea3"
+        }
+      ],
+      "evidence_sha256": "d3289b47ee7583cb200648c3a9fdf2977a87fb0b54ccbc81a6093c1f7da1a34e"
+    },
+    {
+      "slug": "siddsachar-row-bot",
+      "entity": "siddsachar/row-bot",
+      "canonical_url": "https://localllm.kymatalabs.com/p/siddsachar-row-bot/",
+      "repository": "https://github.com/siddsachar/row-bot",
+      "summary": "Publisher description of siddsachar/row-bot: Row-Bot: a local-first AI assistant that gets real work done. It remembers what matters, works in your files, code, designs, browser and apps, runs workflows and agents, and tells you when something needs you, asking before anything risky. Use your ChatGPT, Claude or Grok plan, an API key or local models. Your data stays on your machine. The saved 2026-12-06 catalog classified it under Runners.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Runners work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-06T17:30:14.883826+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "8831468a442eaf52a78b99bb890eb86aa1b4e736",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-07 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/siddsachar/row-bot/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5ed5597bd3c57b5ed82de85c223fdeb3752b5e961a2925b85bd73dfe90debd9d",
+          "blob_sha": "988b2547e2bbefc5b42b3d84c1f616027853e5a5"
+        }
+      ],
+      "evidence_sha256": "5ed5597bd3c57b5ed82de85c223fdeb3752b5e961a2925b85bd73dfe90debd9d"
     }
   ],
   "retirements": [],
