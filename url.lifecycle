@@ -982,6 +982,52 @@
         }
       ],
       "evidence_sha256": "5ed5597bd3c57b5ed82de85c223fdeb3752b5e961a2925b85bd73dfe90debd9d"
+    },
+    {
+      "slug": "alibaba-rtp-llm",
+      "entity": "alibaba/rtp-llm",
+      "canonical_url": "https://localllm.kymatalabs.com/p/alibaba-rtp-llm/",
+      "repository": "https://github.com/alibaba/rtp-llm",
+      "summary": "The saved 2026-12-09 catalog classified alibaba/rtp-llm under Inference Engines and recorded the publisher description: RTP-LLM: Alibaba's high-performance LLM inference engine for diverse applications. The publisher repository returned HTTP 404 on the GitHub API during the 2026-12-11 check; that does not establish whether it was deleted, renamed without a redirect or made private.",
+      "selection_context": "Use this dated reference to trace the previously indexed project and its historical catalog classification; choose a currently available alternative from the ranked catalog.",
+      "limitations": "The publisher source is currently unavailable, so this reference relies on an archived copy of its page from November 2026. Current documentation, installation, licensing and maintenance could not be verified. No current rank or momentum score is assigned, and no runtime test or benchmark is claimed.",
+      "last_catalog_snapshot": "2026-12-09T23:44:06.007316+00:00",
+      "reviewed_on": "2026-12-11",
+      "last_successful_source_commit": "94aaea0b2d6e060fc8d2f3b8f3092d9db4137520",
+      "decision": "Preserve the existing published URL as a dated historical reference while the publisher source is unavailable.",
+      "upstream_status": "publisher source unavailable (HTTP 404) on the 2026-12-11 automated check; archived copy used",
+      "primary_sources": [
+        {
+          "url": "https://web.archive.org/web/20261115110720/https://github.com/alibaba/rtp-llm",
+          "title": "Archived publisher page (Wayback Machine capture 2026-11-15)",
+          "evidence_sha256": "528753414e87a7f9af647f706092285f5354756f81417bbd20527e90f2161387"
+        }
+      ],
+      "evidence_sha256": "528753414e87a7f9af647f706092285f5354756f81417bbd20527e90f2161387"
+    },
+    {
+      "slug": "mgonzs13-llama-ros",
+      "entity": "mgonzs13/llama_ros",
+      "canonical_url": "https://localllm.kymatalabs.com/p/mgonzs13-llama-ros/",
+      "previous_repository": "https://github.com/mgonzs13/llama_ros",
+      "repository": "https://github.com/AI4ROS/llama_ros",
+      "summary": "Publisher description of mgonzs13/llama_ros: llama.cpp (GGUF LLMs) and llava.cpp (GGUF VLMs) for ROS 2. The saved 2026-12-09 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves mgonzs13/llama_ros to AI4ROS/llama_ros. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-09T23:44:06.007316+00:00",
+      "reviewed_on": "2026-12-11",
+      "last_successful_source_commit": "94aaea0b2d6e060fc8d2f3b8f3092d9db4137520",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-11 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/AI4ROS/llama_ros/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4b632b5f5354866fbedbf252627f81b8693ed7e5093d1b9570e95010ad59b5b5",
+          "blob_sha": "f56f514d23417e9babd37eec377544996526325b"
+        }
+      ],
+      "evidence_sha256": "4b632b5f5354866fbedbf252627f81b8693ed7e5093d1b9570e95010ad59b5b5"
     }
   ],
   "retirements": [],
