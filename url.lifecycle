@@ -1028,6 +1028,29 @@
         }
       ],
       "evidence_sha256": "4b632b5f5354866fbedbf252627f81b8693ed7e5093d1b9570e95010ad59b5b5"
+    },
+    {
+      "slug": "razzant-ouroboros",
+      "entity": "razzant/ouroboros",
+      "canonical_url": "https://localllm.kymatalabs.com/p/razzant-ouroboros/",
+      "repository": "https://github.com/razzant/ouroboros",
+      "summary": "Publisher description of razzant/ouroboros: Ouroboros, self-creating AI agent. Born Feb 16, 2026. The saved 2026-12-11 catalog classified it under Local LLM Tools.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Local LLM Tools work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T02:04:02.068935+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "1fc11d3c5b610b74b194872c66ca3a45eeaad638",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/razzant/ouroboros/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "04c9abfdcf74b9fd8991d69e69667439c73cb801c0470bda1c661a3d74b40066",
+          "blob_sha": "8bb8f6e30ba4f467d74cb6861660b8c58b5c356a"
+        }
+      ],
+      "evidence_sha256": "04c9abfdcf74b9fd8991d69e69667439c73cb801c0470bda1c661a3d74b40066"
     }
   ],
   "retirements": [],
