@@ -2,8 +2,8 @@
 
 > The Local LLM Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-13T00:39:43.797586+00:00
-Current catalog records: 246
+Snapshot collected: 2026-12-14T00:13:32.199181+00:00
+Current catalog records: 245
 
 ## Sources and interpretation
 
@@ -40,9 +40,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [MODSetter/SurfSense](https://localllm.kymatalabs.com/p/modsetter-surfsense/) — Inference Engines
 - [alibaba/MNN](https://localllm.kymatalabs.com/p/alibaba-mnn/) — On-Device & Mobile
 - [chenhg5/cc-connect](https://localllm.kymatalabs.com/p/chenhg5-cc-connect/) — Local LLM Tools
+- [AienTech/dossier](https://localllm.kymatalabs.com/p/aientech-dossier/) — Runners
 - [liebridunin1973/meshmuse](https://localllm.kymatalabs.com/p/liebridunin1973-meshmuse/) — Inference Engines
 - [Edge0-AI/Edge0](https://localllm.kymatalabs.com/p/edge0-ai-edge0/) — On-Device & Mobile
-- [AienTech/dossier](https://localllm.kymatalabs.com/p/aientech-dossier/) — Runners
 - [mw00/project-maya](https://localllm.kymatalabs.com/p/mw00-project-maya/) — Quantization & Formats
 - [LearningCircuit/local-deep-research](https://localllm.kymatalabs.com/p/learningcircuit-local-deep-research/) — Inference Engines
 - [cactus-compute/cactus](https://localllm.kymatalabs.com/p/cactus-compute-cactus/) — On-Device & Mobile
