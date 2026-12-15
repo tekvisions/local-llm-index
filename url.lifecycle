@@ -1051,6 +1051,52 @@
         }
       ],
       "evidence_sha256": "04c9abfdcf74b9fd8991d69e69667439c73cb801c0470bda1c661a3d74b40066"
+    },
+    {
+      "slug": "christopherkarani-wax",
+      "entity": "christopherkarani/Wax",
+      "canonical_url": "https://localllm.kymatalabs.com/p/christopherkarani-wax/",
+      "repository": "https://github.com/christopherkarani/Wax",
+      "summary": "Publisher description of christopherkarani/Wax: Shared Single-file memory layer for all your agents, sub mili-second RAG over text, photo and video on Apple Silicon.. No Server. No API. One File. Pure Swift. The saved 2026-12-14 catalog classified it under On-Device & Mobile.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for On-Device & Mobile work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T00:13:32.199181+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "c2cbf83725f8d72e0cd6bd5a73e30c86eeb3c5a5",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/christopherkarani/Wax/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "1bd28938a9e7baa8f75309154d13194f0be7edd786cc5e9d0add5f9d7691b02a",
+          "blob_sha": "d1a2e02e6d58788c4e69242a9df62bc4126ece26"
+        }
+      ],
+      "evidence_sha256": "1bd28938a9e7baa8f75309154d13194f0be7edd786cc5e9d0add5f9d7691b02a"
+    },
+    {
+      "slug": "roy3838-observer",
+      "entity": "Roy3838/Observer",
+      "canonical_url": "https://localllm.kymatalabs.com/p/roy3838-observer/",
+      "repository": "https://github.com/Roy3838/Observer",
+      "summary": "Publisher description of Roy3838/Observer: The micro-agent orchestrator that monitors anything for you. Running on local models. Open Source. The saved 2026-12-14 catalog classified it under Inference Engines.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Inference Engines work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-14T00:13:32.199181+00:00",
+      "reviewed_on": "2026-12-15",
+      "last_successful_source_commit": "c2cbf83725f8d72e0cd6bd5a73e30c86eeb3c5a5",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-15 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Roy3838/Observer/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "2ba9929880e61e90c9dea31af94413933195344abec0c8fcaa23ca25ae95800a",
+          "blob_sha": "8ea1fb9bff3b0a72d5bb2e853df166312c3c57b5"
+        }
+      ],
+      "evidence_sha256": "2ba9929880e61e90c9dea31af94413933195344abec0c8fcaa23ca25ae95800a"
     }
   ],
   "retirements": [],
