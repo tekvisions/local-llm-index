@@ -1097,6 +1097,29 @@
         }
       ],
       "evidence_sha256": "2ba9929880e61e90c9dea31af94413933195344abec0c8fcaa23ca25ae95800a"
+    },
+    {
+      "slug": "john-rocky-apple-silicon-llm-bench",
+      "entity": "john-rocky/apple-silicon-llm-bench",
+      "canonical_url": "https://localllm.kymatalabs.com/p/john-rocky-apple-silicon-llm-bench/",
+      "repository": "https://github.com/john-rocky/apple-silicon-llm-bench",
+      "summary": "Publisher description of john-rocky/apple-silicon-llm-bench: Reproducible on-device LLM benchmarks for Apple Silicon (iPhone 17 Pro, M4 Max): Apple Core AI, MLX, llama.cpp, LiteRT-LM and Core ML on the same model and harness, every number with its quantization and capture session; hybrid Mamba-2 models (Nemotron-3 Nano, Granite-4.0-H, Falcon-H1) included. The saved 2026-12-15 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-15T05:45:05.029652+00:00",
+      "reviewed_on": "2026-12-16",
+      "last_successful_source_commit": "0447976846bad3382981ef59752d244338f420fa",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-16 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8cfe07adc7b91b769506c97b1d5dfe74881e6bb9250a814c8db1e0f2749bb057",
+          "blob_sha": "7695c20832de459dedea7f9fd935a77d9e153eb9"
+        }
+      ],
+      "evidence_sha256": "8cfe07adc7b91b769506c97b1d5dfe74881e6bb9250a814c8db1e0f2749bb057"
     }
   ],
   "retirements": [],
