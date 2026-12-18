@@ -1120,6 +1120,29 @@
         }
       ],
       "evidence_sha256": "8cfe07adc7b91b769506c97b1d5dfe74881e6bb9250a814c8db1e0f2749bb057"
+    },
+    {
+      "slug": "inferflow-inferflow",
+      "entity": "inferflow/inferflow",
+      "canonical_url": "https://localllm.kymatalabs.com/p/inferflow-inferflow/",
+      "repository": "https://github.com/inferflow/inferflow",
+      "summary": "Publisher description of inferflow/inferflow: Inferflow is an efficient and highly configurable inference engine for large language models (LLMs). The saved 2026-12-17 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-17T15:27:20.788621+00:00",
+      "reviewed_on": "2026-12-18",
+      "last_successful_source_commit": "c29b19d788323c1106961f7cc26bbb77245170cc",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-18 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/inferflow/inferflow/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8a79ccebee80194bc16f43183045121211a0f6ce2788fde0a7e2fb38dd0d8ea2",
+          "blob_sha": "670f0319a98e060727aee789f199e237edfd412a"
+        }
+      ],
+      "evidence_sha256": "8a79ccebee80194bc16f43183045121211a0f6ce2788fde0a7e2fb38dd0d8ea2"
     }
   ],
   "retirements": [],
