@@ -2,8 +2,8 @@
 
 > The Local LLM Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-21T18:17:16.161992+00:00
-Current catalog records: 245
+Snapshot collected: 2026-12-22T16:15:48.857990+00:00
+Current catalog records: 246
 
 ## Sources and interpretation
 
@@ -39,29 +39,29 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [alibaba/MNN](https://localllm.kymatalabs.com/p/alibaba-mnn/) — On-Device & Mobile
 - [chenhg5/cc-connect](https://localllm.kymatalabs.com/p/chenhg5-cc-connect/) — Local LLM Tools
 - [tisfeng/Easydict](https://localllm.kymatalabs.com/p/tisfeng-easydict/) — Runners
-- [iamajmeena/neonclipping](https://localllm.kymatalabs.com/p/iamajmeena-neonclipping/) — Runners
 - [mlc-ai/web-llm](https://localllm.kymatalabs.com/p/mlc-ai-web-llm/) — In-Browser
 - [cactus-compute/cactus](https://localllm.kymatalabs.com/p/cactus-compute-cactus/) — On-Device & Mobile
 - [sybil-solutions/inference-optimisation-skill](https://localllm.kymatalabs.com/p/sybil-solutions-inference-optimisation-skill/) — Quantization & Formats
+- [iamajmeena/neonclipping](https://localllm.kymatalabs.com/p/iamajmeena-neonclipping/) — Runners
+- [MakazhanAlpamys/Soup](https://localllm.kymatalabs.com/p/makazhanalpamys-soup/) — Quantization & Formats
+- [PurpleDoubleD/locally-uncensored](https://localllm.kymatalabs.com/p/purpledoubled-locally-uncensored/) — Local LLM Tools
 - [LearningCircuit/local-deep-research](https://localllm.kymatalabs.com/p/learningcircuit-local-deep-research/) — Inference Engines
 - [AienTech/dossier](https://localllm.kymatalabs.com/p/aientech-dossier/) — Runners
 - [mw00/project-maya](https://localllm.kymatalabs.com/p/mw00-project-maya/) — Quantization & Formats
 - [OpenBMB/MiniCPM](https://localllm.kymatalabs.com/p/openbmb-minicpm/) — On-Device & Mobile
-- [PurpleDoubleD/locally-uncensored](https://localllm.kymatalabs.com/p/purpledoubled-locally-uncensored/) — Local LLM Tools
 - [qualcomm/GenieX](https://localllm.kymatalabs.com/p/qualcomm-geniex/) — On-Device & Mobile
 - [simplexai-labs/PolyStrata](https://localllm.kymatalabs.com/p/simplexai-labs-polystrata/) — Quantization & Formats
 - [Root0ne/gguf-radar](https://localllm.kymatalabs.com/p/root0ne-gguf-radar/) — Quantization & Formats
 - [Edge0-AI/Edge0](https://localllm.kymatalabs.com/p/edge0-ai-edge0/) — On-Device & Mobile
 - [Osmantic/ODS](https://localllm.kymatalabs.com/p/osmantic-ods/) — Local UIs & Apps
-- [di-sukharev/opencommit](https://localllm.kymatalabs.com/p/di-sukharev-opencommit/) — Runners
 - [google-ai-edge/LiteRT-LM](https://localllm.kymatalabs.com/p/google-ai-edge-litert-lm/) — On-Device & Mobile
+- [Andyyyy64/whichllm](https://localllm.kymatalabs.com/p/andyyyy64-whichllm/) — Runners
 - [lemonade-sdk/lemonade](https://localllm.kymatalabs.com/p/lemonade-sdk-lemonade/) — Inference Engines
-- [dograh-hq/dograh](https://localllm.kymatalabs.com/p/dograh-hq-dograh/) — Local LLM Tools
 - [opensetlabs/openset-llm](https://localllm.kymatalabs.com/p/opensetlabs-openset-llm/) — Quantization & Formats
 - [pibotspace/PiBot](https://localllm.kymatalabs.com/p/pibotspace-pibot/) — Runners
-- [MakazhanAlpamys/Soup](https://localllm.kymatalabs.com/p/makazhanalpamys-soup/) — Quantization & Formats
+- [di-sukharev/opencommit](https://localllm.kymatalabs.com/p/di-sukharev-opencommit/) — Runners
+- [dograh-hq/dograh](https://localllm.kymatalabs.com/p/dograh-hq-dograh/) — Local LLM Tools
 - [clusterzx/paperless-ai](https://localllm.kymatalabs.com/p/clusterzx-paperless-ai/) — Runners
-- [maziyarpanahi/openmed](https://localllm.kymatalabs.com/p/maziyarpanahi-openmed/) — On-Device & Mobile
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
