@@ -1189,6 +1189,52 @@
         }
       ],
       "evidence_sha256": "45b54572879d5a61cadde87582e7139a8be511972898fce85a33064f5a20194c"
+    },
+    {
+      "slug": "bytedance-abq-llm",
+      "entity": "bytedance/ABQ-LLM",
+      "canonical_url": "https://localllm.kymatalabs.com/p/bytedance-abq-llm/",
+      "repository": "https://github.com/bytedance/ABQ-LLM",
+      "summary": "Publisher description of bytedance/ABQ-LLM: An acceleration library that supports arbitrary bit-width combinatorial quantization operations. The saved 2026-12-24 catalog classified it under Quantization & Formats.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Quantization & Formats work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T15:58:23.774441+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "8e00d18daa20ea40b193b15156495b10e18c6fa6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/bytedance/ABQ-LLM/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "a5d7d8ab7fad42cfd8a02bdfafc862fb66e6b903ff9fe9ee7f3d7802dfd3601e",
+          "blob_sha": "7c75ec2608b3f6bd3da6a41fd2bc8fa38eb78856"
+        }
+      ],
+      "evidence_sha256": "a5d7d8ab7fad42cfd8a02bdfafc862fb66e6b903ff9fe9ee7f3d7802dfd3601e"
+    },
+    {
+      "slug": "modelscope-dash-infer",
+      "entity": "modelscope/dash-infer",
+      "canonical_url": "https://localllm.kymatalabs.com/p/modelscope-dash-infer/",
+      "repository": "https://github.com/modelscope/dash-infer",
+      "summary": "Publisher description of modelscope/dash-infer: DashInfer is a native LLM inference engine aiming to deliver industry-leading performance atop various hardware architectures, including CUDA, x86 and ARMv9. The saved 2026-12-24 catalog classified it under Local UIs & Apps.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Local UIs & Apps work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-24T15:58:23.774441+00:00",
+      "reviewed_on": "2026-12-25",
+      "last_successful_source_commit": "8e00d18daa20ea40b193b15156495b10e18c6fa6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-25 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/modelscope/dash-infer/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4b8259d60819ff48a8e7619be39e5ae922b13e405b6d90b6e4ddb12e4bd2f1e8",
+          "blob_sha": "50f15abdff338ef78c7b712682ac8ee406977157"
+        }
+      ],
+      "evidence_sha256": "4b8259d60819ff48a8e7619be39e5ae922b13e405b6d90b6e4ddb12e4bd2f1e8"
     }
   ],
   "retirements": [],
